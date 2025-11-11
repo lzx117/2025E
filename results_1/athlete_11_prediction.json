@@ -1,0 +1,12 @@
+{
+  "athlete_name": "运动者11",
+  "predicted_score": 1.145,
+  "takeoff_frame": 175,
+  "landing_frame": 193,
+  "total_frames": 299,
+  "feature_count": 52,
+  "confidence_interval": {
+    "lower": 1.045,
+    "upper": 1.245
+  }
+}

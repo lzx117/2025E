@@ -1,0 +1,138 @@
+# 数据路径配置
+data_paths:
+  pose_data_dir: "E:\比赛\数学建模(2025)\比赛\E题\附件\附件3"
+  physique_file: "E:\比赛\数学建模(2025)\比赛\E题\附件\附件4.xlsx"
+  before_scores_file: "E:\比赛\数学建模(2025)\比赛\E题\附件\附件3\姿势调整前\运动者姿势调整前的跳远成绩.txt"
+  after_scores_file: "E:\比赛\数学建模(2025)\比赛\E题\附件\附件3\姿势调整后\运动者姿势调整后的跳远成绩.txt"
+
+
+# 输出目录
+output_dir: "results"
+
+# 关键关节点配置（MediaPipe关节点索引）
+key_joints: [0, 12, 14, 16, 24, 26, 28, 29, 30]
+
+# 生物力学特征配置
+biomech_features:
+  - "ankle_angle"
+  - "knee_angle" 
+  - "hip_angle"
+  - "arm_angle"
+  - "takeoff_angle"
+  - "forward_angle"
+  - "extend_angle"
+  - "landing_angle"
+
+# 特征工程配置
+time_window: 5
+normalization_method: "standard"  # standard, robust, minmax
+pca_variance_ratio: 0.85
+feature_selection_k: 15
+
+# 运动阶段检测配置
+phase_detection:
+  method: "fixed_ratio"  # fixed_ratio, velocity_based, adaptive
+  takeoff_ratio: 0.33    # 起跳帧比例
+  landing_ratio: 0.67    # 落地帧比例
+  velocity_threshold: 0.1  # 速度阈值（用于基于速度的检测）
+
+# 特征提取配置
+feature_extraction:
+  # 角度特征
+  angles:
+    extract_at_key_frames: true
+    key_frame_positions: [0, 0.5, 1.0]  # 相对位置：起跳、中间、落地
+    
+  # 运动学特征
+  kinematics:
+    calculate_velocity: true
+    calculate_acceleration: true
+    calculate_trajectory: true
+    
+  # 姿势特征
+  gesture:
+    hand_gesture_weight: 1.0
+    leg_gesture_weight: 1.0
+    trunk_gesture_weight: 1.0
+
+# 模型参数配置
+model_params:
+  xgboost:
+    n_estimators: 100
+    max_depth: 3
+    learning_rate: 0.1
+    reg_alpha: 0.1
+    reg_lambda: 0.1
+    random_state: 42
+    subsample: 0.8
+    colsample_bytree: 0.8
+    
+  elastic_net:
+    alpha: 0.1
+    l1_ratio: 0.5
+    random_state: 42
+    max_iter: 1000
+    
+  random_forest:
+    n_estimators: 100
+    max_depth: 5
+    random_state: 42
+    min_samples_split: 2
+    min_samples_leaf: 1
+
+# 交叉验证配置
+cross_validation:
+  method: "leave_one_out"  # leave_one_out, k_fold, stratified_k_fold
+  k_folds: 5
+  random_state: 42
+
+# 可视化配置
+visualization:
+  figure_size: [16, 12]
+  dpi: 300
+  style: "seaborn"
+  font_size: 12
+  save_formats: ["png", "pdf"]
+  
+# 特征选择配置
+feature_selection:
+  methods:
+    - "lasso"
+    - "rfe" 
+    - "statistical"
+  lasso_alpha: 0.01
+  rfe_n_features: 15
+  statistical_k: 15
+  combine_method: "intersection_then_frequency"  # intersection, union, intersection_then_frequency
+
+# 数据预处理配置
+preprocessing:
+  handle_missing_values: true
+  interpolation_method: "linear"
+  outlier_detection: true
+  outlier_method: "iqr"  # iqr, zscore, isolation_forest
+  outlier_threshold: 1.5
+
+# 模型评估配置
+evaluation:
+  metrics:
+    - "r2_score"
+    - "rmse"
+    - "mae"
+    - "mape"
+  shap_analysis: true
+  residual_analysis: true
+  
+# 报告生成配置
+reporting:
+  include_plots: true
+  include_feature_importance: true
+  include_model_comparison: true
+  include_recommendations: true
+  language: "zh_CN"
+
+# 调试和日志配置
+debug:
+  verbose: true
+  save_intermediate_results: true
+  log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR

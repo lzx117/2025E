@@ -1,0 +1,15 @@
+height
+metabolism
+takeoff_angle_frame_0
+extend_angle_frame_1
+arm_angle_frame_0
+leg_gesture
+water_rate
+bmi
+arm_angle_frame_2
+avg_acceleration
+weight
+ankle_angle_frame_2
+explosive_index
+muscle_bone_ratio
+muscle_weight

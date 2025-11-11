@@ -1,0 +1,282 @@
+{
+  "dataset_info": {
+    "stage": "original",
+    "samples_count": 31,
+    "features_count": 52,
+    "creation_time": "2025-09-06 22:32:06"
+  },
+  "target_variable": {
+    "name": "target_score",
+    "description": "立定跳远成绩（米）",
+    "min": 1.15,
+    "max": 2.16,
+    "mean": 1.6032258064516127,
+    "std": 0.29891344451501
+  },
+  "features": {
+    "ankle_angle_frame_0": {
+      "category": "角度特征",
+      "description": "踝关节角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "knee_angle_frame_0": {
+      "category": "角度特征",
+      "description": "膝关节角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "hip_angle_frame_0": {
+      "category": "角度特征",
+      "description": "髋关节角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "arm_angle_frame_0": {
+      "category": "角度特征",
+      "description": "臂关节角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "takeoff_angle_frame_0": {
+      "category": "角度特征",
+      "description": "起跳角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "forward_angle_frame_0": {
+      "category": "角度特征",
+      "description": "前屈角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "extend_angle_frame_0": {
+      "category": "角度特征",
+      "description": "前伸角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "landing_angle_frame_0": {
+      "category": "角度特征",
+      "description": "落地角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "ankle_angle_frame_1": {
+      "category": "角度特征",
+      "description": "踝关节角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "knee_angle_frame_1": {
+      "category": "角度特征",
+      "description": "膝关节角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "hip_angle_frame_1": {
+      "category": "角度特征",
+      "description": "髋关节角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "arm_angle_frame_1": {
+      "category": "角度特征",
+      "description": "臂关节角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "takeoff_angle_frame_1": {
+      "category": "角度特征",
+      "description": "起跳角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "forward_angle_frame_1": {
+      "category": "角度特征",
+      "description": "前屈角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "extend_angle_frame_1": {
+      "category": "角度特征",
+      "description": "前伸角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "landing_angle_frame_1": {
+      "category": "角度特征",
+      "description": "落地角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "ankle_angle_frame_2": {
+      "category": "角度特征",
+      "description": "踝关节角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "knee_angle_frame_2": {
+      "category": "角度特征",
+      "description": "膝关节角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "hip_angle_frame_2": {
+      "category": "角度特征",
+      "description": "髋关节角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "arm_angle_frame_2": {
+      "category": "角度特征",
+      "description": "臂关节角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "takeoff_angle_frame_2": {
+      "category": "角度特征",
+      "description": "起跳角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "forward_angle_frame_2": {
+      "category": "角度特征",
+      "description": "前屈角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "extend_angle_frame_2": {
+      "category": "角度特征",
+      "description": "前伸角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "landing_angle_frame_2": {
+      "category": "角度特征",
+      "description": "落地角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "hand_gesture": {
+      "category": "姿势特征",
+      "description": "手部动作幅度",
+      "missing_rate": 0.0
+    },
+    "leg_gesture": {
+      "category": "姿势特征",
+      "description": "腿部动作幅度",
+      "missing_rate": 0.0
+    },
+    "trunk_gesture": {
+      "category": "姿势特征",
+      "description": "躯干动作幅度",
+      "missing_rate": 0.0
+    },
+    "max_velocity": {
+      "category": "运动学特征",
+      "description": "最大速度",
+      "missing_rate": 0.0
+    },
+    "avg_velocity": {
+      "category": "运动学特征",
+      "description": "平均速度",
+      "missing_rate": 0.0
+    },
+    "velocity_x_max": {
+      "category": "运动学特征",
+      "description": "velocity_x_max",
+      "missing_rate": 0.0
+    },
+    "velocity_y_max": {
+      "category": "运动学特征",
+      "description": "velocity_y_max",
+      "missing_rate": 0.0
+    },
+    "max_acceleration": {
+      "category": "运动学特征",
+      "description": "最大加速度",
+      "missing_rate": 0.0
+    },
+    "avg_acceleration": {
+      "category": "运动学特征",
+      "description": "avg_acceleration",
+      "missing_rate": 0.0
+    },
+    "total_distance": {
+      "category": "运动学特征",
+      "description": "总运动距离",
+      "missing_rate": 0.0
+    },
+    "horizontal_distance": {
+      "category": "运动学特征",
+      "description": "水平位移",
+      "missing_rate": 0.0
+    },
+    "vertical_displacement": {
+      "category": "其他特征",
+      "description": "vertical_displacement",
+      "missing_rate": 0.0
+    },
+    "trajectory_efficiency": {
+      "category": "其他特征",
+      "description": "轨迹效率",
+      "missing_rate": 0.0
+    },
+    "age": {
+      "category": "体质特征",
+      "description": "年龄",
+      "missing_rate": 0.0
+    },
+    "height": {
+      "category": "体质特征",
+      "description": "身高",
+      "missing_rate": 0.0
+    },
+    "weight": {
+      "category": "体质特征",
+      "description": "体重",
+      "missing_rate": 0.0
+    },
+    "body_fat_rate": {
+      "category": "其他特征",
+      "description": "body_fat_rate",
+      "missing_rate": 0.0
+    },
+    "muscle_weight": {
+      "category": "体质特征",
+      "description": "muscle_weight",
+      "missing_rate": 0.0
+    },
+    "bone_weight": {
+      "category": "体质特征",
+      "description": "bone_weight",
+      "missing_rate": 0.0
+    },
+    "water_rate": {
+      "category": "其他特征",
+      "description": "water_rate",
+      "missing_rate": 0.0
+    },
+    "metabolism": {
+      "category": "其他特征",
+      "description": "metabolism",
+      "missing_rate": 0.0
+    },
+    "gender": {
+      "category": "其他特征",
+      "description": "gender",
+      "missing_rate": 0.0
+    },
+    "bmi": {
+      "category": "体质特征",
+      "description": "身体质量指数",
+      "missing_rate": 0.0
+    },
+    "muscle_rate": {
+      "category": "体质特征",
+      "description": "肌肉率",
+      "missing_rate": 0.0
+    },
+    "explosive_index": {
+      "category": "其他特征",
+      "description": "爆发力指数",
+      "missing_rate": 0.0
+    },
+    "body_density": {
+      "category": "其他特征",
+      "description": "body_density",
+      "missing_rate": 0.0
+    },
+    "muscle_bone_ratio": {
+      "category": "体质特征",
+      "description": "muscle_bone_ratio",
+      "missing_rate": 0.0
+    },
+    "is_after_adjustment": {
+      "category": "其他特征",
+      "description": "是否为调整后数据",
+      "missing_rate": 0.0
+    }
+  },
+  "sample_distribution": {
+    "调整前": 16,
+    "调整后": 15
+  }
+}

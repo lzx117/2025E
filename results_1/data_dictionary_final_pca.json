@@ -1,0 +1,52 @@
+{
+  "dataset_info": {
+    "stage": "final_pca",
+    "samples_count": 31,
+    "features_count": 6,
+    "creation_time": "2025-09-06 22:32:13"
+  },
+  "target_variable": {
+    "name": "target_score",
+    "description": "立定跳远成绩（米）",
+    "min": 1.15,
+    "max": 2.16,
+    "mean": 1.6032258064516127,
+    "std": 0.29891344451501
+  },
+  "features": {
+    "PC1": {
+      "category": "主成分特征",
+      "description": "第1主成分",
+      "missing_rate": 0.0
+    },
+    "PC2": {
+      "category": "主成分特征",
+      "description": "第2主成分",
+      "missing_rate": 0.0
+    },
+    "PC3": {
+      "category": "主成分特征",
+      "description": "第3主成分",
+      "missing_rate": 0.0
+    },
+    "PC4": {
+      "category": "主成分特征",
+      "description": "第4主成分",
+      "missing_rate": 0.0
+    },
+    "PC5": {
+      "category": "主成分特征",
+      "description": "第5主成分",
+      "missing_rate": 0.0
+    },
+    "PC6": {
+      "category": "主成分特征",
+      "description": "第6主成分",
+      "missing_rate": 0.0
+    }
+  },
+  "sample_distribution": {
+    "调整前": 16,
+    "调整后": 15
+  }
+}

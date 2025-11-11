@@ -1,0 +1,4 @@
+# 设置路径（请根据实际情况修改）
+    attachment3_path = "E:\比赛\数学建模(2025)\比赛\E题\excel_data\附件3"  # 附件3文件夹路径
+    attachment4_path = "E:\比赛\数学建模(2025)\比赛\E题\附件\附件4.xlsx"  # 附件4文件路径
+    output_base_path = "E:\比赛\数学建模(2025)\比赛\E题\P2_result"  # 输出路径

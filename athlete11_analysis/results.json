@@ -1,0 +1,204 @@
+{
+  "prediction": {
+    "predicted_score": 1.5,
+    "confidence_interval": {
+      "lower": 0.9141296487505804,
+      "upper": 2.0858703512494197
+    },
+    "training_score_range": {
+      "min": 1.15,
+      "max": 2.16,
+      "mean": 1.6032258064516127,
+      "std": 0.29891344451501
+    }
+  },
+  "recommendations": {
+    "priority_areas": [
+      {
+        "feature": "height",
+        "importance": 0.06666666666666667,
+        "current_value": 120.0,
+        "benchmark_mean": 162.53548387096774,
+        "priority": "高",
+        "gap": 42.53548387096774
+      },
+      {
+        "feature": "metabolism",
+        "importance": 0.06666666666666667,
+        "current_value": 1023.0,
+        "benchmark_mean": 1372.774193548387,
+        "priority": "高",
+        "gap": 349.7741935483871
+      },
+      {
+        "feature": "weight",
+        "importance": 0.06666666666666667,
+        "current_value": 21.0,
+        "benchmark_mean": 53.06451612903225,
+        "priority": "高",
+        "gap": 32.06451612903225
+      },
+      {
+        "feature": "arm_angle_frame_0",
+        "importance": 0.06666666666666667,
+        "current_value": 127.93158062789627,
+        "benchmark_mean": 128.57983215613234,
+        "priority": "中",
+        "gap": 0.6482515282360737
+      },
+      {
+        "feature": "forward_angle_frame_0",
+        "importance": 0.06666666666666667,
+        "current_value": 45.0,
+        "benchmark_mean": 34.66270804662512,
+        "priority": "低",
+        "gap": -10.33729195337488
+      },
+      {
+        "feature": "takeoff_angle_frame_0",
+        "importance": 0.06666666666666667,
+        "current_value": 45.0,
+        "benchmark_mean": 63.37898771768398,
+        "priority": "高",
+        "gap": 18.378987717683977
+      },
+      {
+        "feature": "arm_angle_frame_2",
+        "importance": 0.06666666666666667,
+        "current_value": 98.87001776133046,
+        "benchmark_mean": 156.32615356357826,
+        "priority": "高",
+        "gap": 57.4561358022478
+      },
+      {
+        "feature": "extend_angle_frame_1",
+        "importance": 0.06666666666666667,
+        "current_value": 45.0,
+        "benchmark_mean": 147.0294469954999,
+        "priority": "高",
+        "gap": 102.02944699549991
+      },
+      {
+        "feature": "bmi",
+        "importance": 0.06666666666666667,
+        "current_value": 14.583333333333334,
+        "benchmark_mean": 19.831709840626424,
+        "priority": "高",
+        "gap": 5.24837650729309
+      },
+      {
+        "feature": "explosive_index",
+        "importance": 0.06666666666666667,
+        "current_value": 0.7307142857142856,
+        "benchmark_mean": 0.6788732529101369,
+        "priority": "中",
+        "gap": -0.05184103280414876
+      }
+    ],
+    "specific_suggestions": [
+      {
+        "area": "综合",
+        "priority": "高",
+        "suggestion": "针对height进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "综合",
+        "priority": "高",
+        "suggestion": "针对metabolism进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "体能",
+        "priority": "高",
+        "suggestion": "针对weight进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "技术动作",
+        "priority": "中",
+        "suggestion": "改进手臂摆动时机和幅度"
+      },
+      {
+        "area": "技术动作",
+        "priority": "低",
+        "suggestion": "针对forward_angle_frame_0进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "技术动作",
+        "priority": "高",
+        "suggestion": "针对takeoff_angle_frame_0进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "技术动作",
+        "priority": "高",
+        "suggestion": "练习手臂摆动协调性，加强肩部力量训练"
+      },
+      {
+        "area": "技术动作",
+        "priority": "高",
+        "suggestion": "针对extend_angle_frame_1进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "体能",
+        "priority": "高",
+        "suggestion": "针对bmi进行专项训练（适合儿童年龄特点）"
+      },
+      {
+        "area": "综合",
+        "priority": "中",
+        "suggestion": "加强快速力量练习，但要注意运动强度适合儿童"
+      }
+    ],
+    "improvement_potential": {
+      "current_prediction": 1.5,
+      "improved_prediction": 1.5,
+      "potential_improvement": 0.0,
+      "improvement_percentage": 0.0
+    }
+  },
+  "athlete11_features": {
+    "height": {
+      "0": 120.0
+    },
+    "metabolism": {
+      "0": 1023.0
+    },
+    "weight": {
+      "0": 21.0
+    },
+    "arm_angle_frame_0": {
+      "0": 127.93158062789627
+    },
+    "forward_angle_frame_0": {
+      "0": 45.0
+    },
+    "takeoff_angle_frame_0": {
+      "0": 45.0
+    },
+    "arm_angle_frame_2": {
+      "0": 98.87001776133046
+    },
+    "extend_angle_frame_1": {
+      "0": 45.0
+    },
+    "bmi": {
+      "0": 14.583333333333334
+    },
+    "explosive_index": {
+      "0": 0.7307142857142856
+    },
+    "avg_acceleration": {
+      "0": 103.42058137942671
+    },
+    "water_rate": {
+      "0": 65.0
+    },
+    "leg_gesture": {
+      "0": 56.653217233430496
+    },
+    "muscle_bone_ratio": {
+      "0": 6.25
+    },
+    "ankle_angle_frame_2": {
+      "0": 150.49994613323298
+    }
+  }
+}

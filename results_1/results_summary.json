@@ -1,0 +1,26 @@
+{
+  "model_performance": {
+    "r2_score": 0.9621605815683963,
+    "rmse": 0.057200187983966075,
+    "mae": 0.04718484705544287,
+    "mape": 3.128607099901701
+  },
+  "selected_features": [
+    "metabolism",
+    "height",
+    "takeoff_angle_frame_0",
+    "arm_angle_frame_2",
+    "water_rate",
+    "ankle_angle_frame_2",
+    "avg_acceleration",
+    "forward_angle_frame_0",
+    "extend_angle_frame_1",
+    "bmi",
+    "weight",
+    "landing_angle_frame_2",
+    "explosive_index",
+    "arm_angle_frame_0",
+    "muscle_weight"
+  ],
+  "pca_components": 6
+}

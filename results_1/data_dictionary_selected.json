@@ -1,0 +1,97 @@
+{
+  "dataset_info": {
+    "stage": "selected",
+    "samples_count": 31,
+    "features_count": 15,
+    "creation_time": "2025-09-06 22:32:07"
+  },
+  "target_variable": {
+    "name": "target_score",
+    "description": "立定跳远成绩（米）",
+    "min": 1.15,
+    "max": 2.16,
+    "mean": 1.6032258064516127,
+    "std": 0.29891344451501
+  },
+  "features": {
+    "metabolism": {
+      "category": "其他特征",
+      "description": "metabolism",
+      "missing_rate": 0.0
+    },
+    "height": {
+      "category": "体质特征",
+      "description": "身高",
+      "missing_rate": 0.0
+    },
+    "takeoff_angle_frame_0": {
+      "category": "角度特征",
+      "description": "起跳角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "arm_angle_frame_2": {
+      "category": "角度特征",
+      "description": "臂关节角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "water_rate": {
+      "category": "其他特征",
+      "description": "water_rate",
+      "missing_rate": 0.0
+    },
+    "ankle_angle_frame_2": {
+      "category": "角度特征",
+      "description": "踝关节角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "avg_acceleration": {
+      "category": "运动学特征",
+      "description": "avg_acceleration",
+      "missing_rate": 0.0
+    },
+    "forward_angle_frame_0": {
+      "category": "角度特征",
+      "description": "前屈角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "extend_angle_frame_1": {
+      "category": "角度特征",
+      "description": "前伸角度(空中时刻)",
+      "missing_rate": 0.0
+    },
+    "bmi": {
+      "category": "体质特征",
+      "description": "身体质量指数",
+      "missing_rate": 0.0
+    },
+    "weight": {
+      "category": "体质特征",
+      "description": "体重",
+      "missing_rate": 0.0
+    },
+    "landing_angle_frame_2": {
+      "category": "角度特征",
+      "description": "落地角度(落地时刻)",
+      "missing_rate": 0.0
+    },
+    "explosive_index": {
+      "category": "其他特征",
+      "description": "爆发力指数",
+      "missing_rate": 0.0
+    },
+    "arm_angle_frame_0": {
+      "category": "角度特征",
+      "description": "臂关节角度(起跳时刻)",
+      "missing_rate": 0.0
+    },
+    "muscle_weight": {
+      "category": "体质特征",
+      "description": "muscle_weight",
+      "missing_rate": 0.0
+    }
+  },
+  "sample_distribution": {
+    "调整前": 16,
+    "调整后": 15
+  }
+}

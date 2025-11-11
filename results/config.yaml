@@ -1,0 +1,54 @@
+biomech_features:
+- ankle_angle
+- knee_angle
+- hip_angle
+- arm_angle
+- takeoff_angle
+- forward_angle
+- extend_angle
+- landing_angle
+data_paths:
+  after_scores_file: 运动者姿势调整后的跳远成绩.txt
+  before_scores_file: 运动者姿势调整前的跳远成绩.txt
+  physique_file: 附件4.xlsx
+  pose_data_dir: 附件3
+feature_selection_k: 15
+key_joints:
+- 0
+- 12
+- 14
+- 16
+- 24
+- 26
+- 28
+- 29
+- 30
+model_params:
+  elastic_net:
+    alpha: 0.1
+    l1_ratio: 0.5
+    max_iter: 2000
+    random_state: 42
+  random_forest:
+    max_depth: 5
+    n_estimators: 100
+    random_state: 42
+  xgboost:
+    learning_rate: 0.1
+    max_depth: 3
+    n_estimators: 100
+    random_state: 42
+    reg_alpha: 0.1
+    reg_lambda: 0.1
+normalization_method: standard
+output_dir: results
+pca_variance_ratio: 0.85
+phase_detection:
+  frame_rate: 30
+  initial_height_threshold: 10
+  method: advanced
+  n_clusters: 5
+  polyorder: 2
+  velocity_threshold: 0.1
+  window_size: 7
+time_window: 5
